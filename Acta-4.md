@@ -8,6 +8,7 @@
 * Marcos Caraduje Martínez - UO270285
 # Reparto de trabajo
 Cada uno hizo ha de arreglar los fallos en la documentación que le corresponden.
+Respecta al reparto de trabajo para el frontend y backend no lo tenemos decidido, pues creemos que aún no tenemos el conocimiento suficiente para hacerlo correctamente
 # Revisión de estado de tareas
 ## SOLID
 Seguimos investigando cómo funciona, pero va a ser la última tecnología que usaremos. Aunque en clase se nos explico un poco el funcionamiento de estos principios y más o menos lo entendemos.
