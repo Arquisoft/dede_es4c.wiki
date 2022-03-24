@@ -14,7 +14,7 @@ Estamos trabajando en añadir la nueva funcionalidad que describen los Issues.
 ## Backend
 Estamos trabajando en añadir la nueva funcionalidad que describen los Issues.
 ## SOLID
-Estamos trabajando para conectad los PODs con el proyecto
+Estamos trabajando para conectar los PODs con el proyecto
 # Decisiones tomadas
 ## Issues
 Acordamos que Issues añadir al proyecto
