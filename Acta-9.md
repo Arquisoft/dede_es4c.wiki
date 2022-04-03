@@ -16,7 +16,7 @@ Se han seguido trabajando sobre las issues que habíamos creado, no se han compl
 ## Backend
 Misma situación que con el Frontend, seguimos con las issues del acta anterior. Vamos a centrarnos en la gestión de usuarios y a mejorar los productos de la tienda.
 ## SOLID
-La aplicación mantiene conexión con los PODs y podemos gestionar la sesión, pero somos capaces de obtener el nombre.
+La aplicación mantiene conexión con los PODs y podemos gestionar la sesión, pero de momento solo somos capaces de obtener el nombre.
 # Decisiones tomadas
 Hemos utilizado heroku para el despliegue de la aplicación, que era uno de los principales motivos de esta reunión.
 
