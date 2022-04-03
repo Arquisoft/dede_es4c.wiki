@@ -1,5 +1,5 @@
 # Fecha
-28/03/2022
+03/03/2022
 # Lista de participantes
 * Daniel Ferreira Gómez - UO277603 
 * Damir Abdrafikov - UO277306 
