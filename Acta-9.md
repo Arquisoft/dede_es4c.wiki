@@ -14,7 +14,7 @@ En la reunión se ha revisado el estado de la documentación de cara a la revisi
 ## Frontend
 Se han seguido trabajando sobre las issues que habíamos creado, no se han completado todas, pero se irán haciendo de cara a la entrega final.
 ## Backend
-Misma situación que con el Frontend, seguimos con las issues del acta anterior. Vamos a centrarnos en la gestión de usuarios y a mejorar los productos de la tienda.
+Misma situación que con el Frontend, seguimos con las issues del acta anterior. Vamos a centrarnos en seguir mejorando los productos y en la gestión de pedidos.
 ## SOLID
 La aplicación mantiene conexión con los PODs y podemos gestionar la sesión, pero de momento solo somos capaces de obtener el nombre.
 # Decisiones tomadas
