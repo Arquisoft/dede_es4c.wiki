@@ -21,11 +21,11 @@ Por otra parte, la obtención de datos del usuario de su POD tiene una alta prio
 # Decisiones tomadas
 Hemos decidido retractarnos sobre la decisión de desplegar en Heroku. Lo replantearemos para buscar una mejor opción.
 # Issuses creadas
-[Buscar una api para calcular costes](https://github.com/Arquisoft/dede_es4c/issues/147)
-[Crear base de datos secundaria para tests](https://github.com/Arquisoft/dede_es4c/issues/146)
-[Mejorar documentación](https://github.com/Arquisoft/dede_es4c/issues/145)
-[Cubrir más porcentaje de tests Frontend](https://github.com/Arquisoft/dede_es4c/issues/144)
-[Rediseñar página historia](https://github.com/Arquisoft/dede_es4c/issues/143)
-[Hacer vista de pedidos](https://github.com/Arquisoft/dede_es4c/issues/142)
-[Validadores ](https://github.com/Arquisoft/dede_es4c/issues/141)
-[Obtener datos del POD](https://github.com/Arquisoft/dede_es4c/issues/148)
+- [Buscar una api para calcular costes](https://github.com/Arquisoft/dede_es4c/issues/147)
+- [Crear base de datos secundaria para tests](https://github.com/Arquisoft/dede_es4c/issues/146)
+- [Mejorar documentación](https://github.com/Arquisoft/dede_es4c/issues/145)
+- [Cubrir más porcentaje de tests Frontend](https://github.com/Arquisoft/dede_es4c/issues/144)
+- [Rediseñar página historia](https://github.com/Arquisoft/dede_es4c/issues/143)
+- [Hacer vista de pedidos](https://github.com/Arquisoft/dede_es4c/issues/142)
+- [Validadores ](https://github.com/Arquisoft/dede_es4c/issues/141)
+- [Obtener datos del POD](https://github.com/Arquisoft/dede_es4c/issues/148)
