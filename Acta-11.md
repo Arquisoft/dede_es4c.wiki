@@ -24,6 +24,7 @@ Hemos decidido utilizar la API de Shippo para calcular los costes de los diferen
 * [Calcular costes de envío](https://github.com/Arquisoft/dede_es4c/issues/157)
 * [Hacer tests end to end Frontend](https://github.com/Arquisoft/dede_es4c/issues/156)
 * [Crear fichero .env](https://github.com/Arquisoft/dede_es4c/issues/155)
+* [Añadir documento con decisiones arquitectónicas](https://github.com/Arquisoft/dede_es4c/issues/159)
 # Issues cerradas
 * [Obtener datos del POD](https://github.com/Arquisoft/dede_es4c/issues/148)
 * [Buscar una API para calcular costes](https://github.com/Arquisoft/dede_es4c/issues/147)
