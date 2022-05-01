@@ -71,7 +71,7 @@
 
 # Decisión Arquitectónica 11
 * **Título**: Despliegue de la aplicación
-* **Estado**: Pendiente
+* **Estado**: Aceptada
 * **Contexto**: Usar una librería para React hace que el desarrollo de la interfaz de usuario sea más llevadero.
 * **Decisión**: Hemos buscado otra opción para el despliegue. Esta es AZURE.
 * **Consecuencias**: Todavía no lo hemos conseguido, por lo que nos toca seguir intentándolo.
