@@ -72,6 +72,6 @@
 # Decisión Arquitectónica 11
 * **Título**: Despliegue de la aplicación
 * **Estado**: Aceptada
-* **Contexto**: Dado que Heroku finalmente no sirvió como despliegue, teníamos que buscar una nueva.
+* **Contexto**: Dado que Heroku finalmente no sirvió como despliegue, teníamos que buscar una nueva plataforma.
 * **Decisión**: Hemos buscado otra opción para el despliegue. Esta es AZURE.
 * **Consecuencias**: Todavía no lo hemos conseguido, por lo que nos toca seguir intentándolo.
